@@ -26,7 +26,8 @@
 - Creación del README → Nadia Molina
 - Creación del Project Board Kanban → Nadia Molina
 - Carga de Issues y Milestone → Nadia Molina
-- Creación de ramas personales → En curso de todas las integrantes
+- Realización del merge → Agustina Alonzo  
+- Creación de ramas personales → Todas las integrantes
 
 
 
