@@ -28,11 +28,5 @@
 - Carga de Issues y Milestone → Nadia Molina
 - Creación de ramas personales → En curso de todas las integrantes
 
----
 
-## Daily Stand-up
 
-**Griselda Aguirre** 
-- Creé la Organización en Github y el repositorio del proyecto.  
-- Hoy: Voy a crear mi rama personal, agregar conceptos y editar el README.  
-- Bloqueos: Ninguno por ahora.
